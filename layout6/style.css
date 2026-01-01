@@ -1,0 +1,110 @@
+.banner{
+    background-image: url(images/homeimg.png);
+    border: 1px solid;
+    height: 70vh;
+}
+.banner h1{
+    font-size: 60px;
+}
+.banner h2{
+    font-size: 50px;
+}
+.card{
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 10px 10px 15px;
+}
+.ban{
+    background-image: url(images/bag.png);
+    border: 1px solid;
+    margin-top: 40px;
+}
+.place{
+ height: 50vh;
+ margin-top: 40px;
+ width: 200vh;
+ margin-right: 40px;
+ justify-content: space-around;
+}
+.client{
+    margin-top: 20px;
+    border: 1px solid green;
+    background-color: green;
+    width: 350px;
+    
+}
+#dropdownMenuButton1{
+    margin-left: 300px;
+    padding: 10px;
+}
+.foot{
+    display: flex;
+    justify-content: space-evenly;
+    line-height: 0%;
+    height: 30vh;
+background-color: rgb(182, 231, 84);
+}
+.p{
+    text-align: center;
+    line-height: 0%;
+}
+.base{
+
+    border: 1px solid rgb(182, 231, 84);
+    background-color: rgb(182, 231, 84);;
+}
+.back{
+    background-image: url(images/lake1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 50vh;
+
+}
+.text1{
+    border: 1px solid green;
+    width: fit-content;
+    padding: 20px;
+    margin-left: 350px;
+    margin-top: 20px;
+    background-color: green;
+    border-radius: 15px;
+}
+.card-img-top{
+    border-radius: 15px;
+}
+.pic{
+    border: 1px solid rgb(159, 155, 155);
+    width: 150vh;
+    margin-left:250px;
+    border-radius: 20px;
+    background-color: rgb(159, 155, 155);
+}
+.con,.form{
+    border: 1px solid;
+    width: 800px;
+    padding: 10px;
+}
+.bus:hover{
+    background-color: antiquewhite;
+}
+.train:hover{
+    background-color: rgb(186, 113, 254);
+}
+.button1{
+    margin-left: 400px;
+}
+.bus{
+    margin-left: 200px;
+}.train{
+    margin-left: 300px;
+}
+.sea{
+    margin-right: 300px;
+    padding: 20px;
+}
+.free{
+    margin-right: 200px;
+    padding: 20px;
+    width: 100px;
+
+}
